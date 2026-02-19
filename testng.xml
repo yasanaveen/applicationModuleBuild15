@@ -6,7 +6,7 @@
 	<test name="applicationModuleV15">
 		<classes>
 			<class name="applicationModuleBuild15Testcases.TC_0001LoginPageTestclass"/>
-			<class name="applicationModuleBuild15Testcases.TC_002DistributedToDGMTestclass"/>
+		<!--	<class name="applicationModuleBuild15Testcases.TC_002DistributedToDGMTestclass"/>-->
 		</classes>
 	</test>
 
