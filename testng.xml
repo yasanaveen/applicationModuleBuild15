@@ -1,0 +1,13 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd">
+
+<suite name="suiteTest">
+
+	<test name="applicationModuleV15">
+		<classes>
+			<class name="applicationModuleBuild15Testcases.TC_0001LoginPageTestclass"/>
+			<class name="applicationModuleBuild15Testcases.TC_002DistributedToDGMTestclass"/>
+		</classes>
+	</test>
+
+</suite>

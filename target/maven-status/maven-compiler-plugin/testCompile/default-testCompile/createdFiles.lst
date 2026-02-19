@@ -1,0 +1,6 @@
+applicationModulePageObjects\LoginPageObjects.class
+applicationModuleBuild15Testcases\TC_0001LoginPageTestclass.class
+applicationModulePageObjects\DistributedToDGMScreen.class
+applicationModuleBuild15Testcases\BaseClass.class
+applicationModuleBuild15Testcases\TC_002DistributedToDGMTestclass.class
+Utills\WaitUtill.class
